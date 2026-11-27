@@ -1,0 +1,14 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/taskforge",
+    "crates/ironforge",
+    "crates/roguelike",
+    "crates/guessing_game",
+]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2021"
+authors = ["Shane Bennett <contact@raioix.com>"]
+license = "MIT"
